@@ -2,7 +2,7 @@
 
 **Desktop research workbench for postflop decision analysis, solver integration and model evaluation.**
 
-Developed by [Dmytro Zatsatynin](https://github.com/zatsarynin-dot), independent AI developer. This is a technical portfolio of a locally developed desktop application, not a release of the source code or a trained poker model.
+Developed by [Dmytro Zatsatynin](https://github.com/Zatsarynin), independent AI developer. This is a technical portfolio of a locally developed desktop application, not a release of the source code or a trained poker model.
 
 ## What I built
 
@@ -35,9 +35,9 @@ The Rust integration uses the third-party [postflop-solver](https://github.com/b
 
 I am interested in connecting with developers and researchers working on Rust, numerical computing, GPU acceleration, PyQt, game-theory algorithms and reproducible machine learning. In particular, I welcome feedback on solver integration and evaluation, evidence-based performance improvements, and development of accessible **offline** educational tools.
 
-For research and collaboration, [open an issue](https://github.com/zatsarynin-dot/gto-studio-portfolio/issues) or visit my [GitHub profile](https://github.com/zatsarynin-dot).
+For research and collaboration, [open an issue](https://github.com/Zatsarynin/gto-studio-portfolio/issues) or visit my [GitHub profile](https://github.com/Zatsarynin).
 
-Related research: [Verifiable Learning AI](https://github.com/zatsarynin-dot/verifiable-learning-ai).
+Related research: [Verifiable Learning AI](https://github.com/Zatsarynin/verifiable-learning-ai).
 
 ## Repository scope
 
