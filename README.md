@@ -10,9 +10,9 @@ Developed by [Dmytro Zatsatynin](https://github.com/Zatsarynin), independent AI 
 
 ![GTO Studio v2 main Solve workspace with two hand-range matrices](nn7s5sjh_01_setup.png)
 
-**Compare workspace** — side-by-side IP/OOP strategy matrices and aggregated equity, EV and equity-realization statistics.
+**Compare: Strategy + EV** — side-by-side IP/OOP strategy matrices with numerical expected values in individual hand cells and aggregated equity, EV and equity-realization statistics.
 
-![Comparison of IP and OOP hand matrices](auto_06_compare.png)
+![Comparison of IP and OOP hand matrices with EV values](GTO-Studio-Compare-Strategy-EV-2026-04-18.png)
 
 | Strategy and hand-level values | Equity visualization |
 |---|---|
