@@ -2,11 +2,31 @@
 
 **Desktop research workbench for postflop decision analysis, solver integration and model evaluation.**
 
-Developed by [Dmytro Zatsatynin](https://github.com/Zatsarynin), independent AI developer. This is a technical portfolio of a locally developed desktop application, not a release of the source code or a trained poker model.
+Developed by [Dmytro Zatsatynin](https://github.com/Zatsarynin), independent AI developer. GTO Studio combines numerical solvers, visual analysis and experimental neural-network workflows in a Python/PyQt5 desktop application.
+
+## Interface gallery
+
+**Solve workspace (v2)** — configure positions, stacks, ranges, board and solver engine in one place.
+
+![GTO Studio v2 main Solve workspace with two hand-range matrices](nn7s5sjh_01_setup.png)
+
+**Compare workspace** — side-by-side IP/OOP strategy matrices and aggregated equity, EV and equity-realization statistics.
+
+![Comparison of IP and OOP hand matrices](auto_06_compare.png)
+
+| Strategy and hand-level values | Equity visualization |
+|---|---|
+| [![Postflop strategy matrix](auto_04_after_solve.png)](auto_04_after_solve.png) | [![Equity curves and summary table](auto_07_graphs.png)](auto_07_graphs.png) |
+
+**Game-tree navigation** — inspect an example decision branch and associated action frequencies.
+
+[![Navigating the example decision tree](auto_08_navigated.png)](auto_08_navigated.png)
+
+*Actual archived GUI test captures from April–May 2026, showing different development versions. These images demonstrate the interface, not a certified strategy or benchmark. The experimental engine speed estimate displayed in the v2 capture has not been independently validated for this portfolio.*
 
 ## What I built
 
-GTO Studio v2 brings calculation, analysis and experimental neural-network workflows into one Python/PyQt5 desktop interface. Instead of manually moving between separate scripts, solver outputs and data inspection tools, the application exposes six dedicated workspaces:
+GTO Studio v2 exposes six dedicated workspaces:
 
 | Workspace | Purpose |
 |---|---|
@@ -33,12 +53,10 @@ The Rust integration uses the third-party [postflop-solver](https://github.com/b
 
 ## Collaboration
 
-I am interested in connecting with developers and researchers working on Rust, numerical computing, GPU acceleration, PyQt, game-theory algorithms and reproducible machine learning. In particular, I welcome feedback on solver integration and evaluation, evidence-based performance improvements, and development of accessible **offline** educational tools.
+I welcome collaboration with Rust, numerical computing, GPU acceleration, PyQt, game-theory and reproducible machine-learning developers, especially on solver integration and evaluation, evidence-based performance improvements, and accessible **offline** educational tools.
 
-For research and collaboration, [open an issue](https://github.com/Zatsarynin/gto-studio-portfolio/issues) or visit my [GitHub profile](https://github.com/Zatsarynin).
-
-Related research: [Verifiable Learning AI](https://github.com/Zatsarynin/verifiable-learning-ai).
+[Open an issue](https://github.com/Zatsarynin/gto-studio-portfolio/issues) · [GitHub profile](https://github.com/Zatsarynin) · [Related research: Verifiable Learning AI](https://github.com/Zatsarynin/verifiable-learning-ai)
 
 ## Repository scope
 
-This showcase contains original descriptive material only. Source code, solver binaries, third-party archives, trained models, user ranges, private hand histories, credentials, and raw datasets remain outside this public repository. No live-game assistance or automated wagering functionality is distributed here.
+This showcase contains original descriptive material and archived interface screenshots. Source code, solver binaries, third-party archives, trained models, raw range files, private hand histories, credentials, and raw datasets remain outside this public repository. No live-game assistance or automated wagering functionality is distributed here.
